@@ -20,3 +20,9 @@ All notable changes to this project are documented in this file.
 
 - API key is resolved server-side only; the browser client never receives it.
 - Path traversal is guarded by workspace-rooted resolution (`resolve` + prefix check against the workspace root).
+
+## [0.1.0] - 2026-08-16 (final)
+
+- Added path-traversal self-check (`npm run self-check`, 8 cases).
+- Added screenshots directory note for storefront listings.
+- Repository published to Gitee and GitHub; pending awesome-dsh-plugin listing.
