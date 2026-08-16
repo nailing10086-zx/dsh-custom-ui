@@ -21,6 +21,9 @@
       ]
     }
   },
+  "scripts": {
+    "self-check": "node scripts/self-check.mjs"
+  },
   "files": [
     "lib",
     "cordis.patch.yml"
