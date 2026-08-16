@@ -1,0 +1,6 @@
+# dsh-custom-ui bundle patch: registers the host-side routes for balance and
+# file-tree browsing. Applied as a profile bundle layer via dsh.bundle.patch.
+- insert:
+    - id: custom-ui
+      name: 'dsh-custom-ui'
+      config: {}
